@@ -1,0 +1,312 @@
+* {
+  box-sizing: border-box;
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+body {
+  font-family: "Heebo", sans-serif;
+  background-color: #edf0f3;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0 0 15px;
+}
+
+h1 {
+  font-size: 37px;
+}
+
+h2 {
+  font-size: 27px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  transition: 0.1s;
+}
+
+textarea {
+  resize: none;
+}
+
+input:hover,
+textarea:hover {
+  border-color: #878787;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #3f51b5;
+  border-width: 2px;
+  padding: 14px;
+}
+
+button {
+  background-color: #000;
+  border: 2px solid #000;
+  border-radius: 5px;
+  color: #fff;
+  padding: 7px 20px;
+  font-family: "Heebo", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  color: #000;
+  background-color: #fff;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  gap: 20px;
+  list-style-type: none;
+}
+
+nav ul a {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+nav ul a:before {
+  height: 2px;
+}
+
+a {
+  position: relative;
+  color: #3e50b5;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+a:before {
+  content: "";
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 0;
+  height: 1px;
+  background-color: #3e50b5;
+  transition: 0.3s;
+}
+
+a:hover:before {
+  width: 100%;
+}
+
+img {
+  display: block;
+}
+
+@media (max-width: 1200px) {
+  h1 {
+    font-size: 30px;
+  }
+}
+
+.form {
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 25%);
+  border-radius: 10px;
+  text-align: center;
+  background-color: #fff;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form h2 {
+  color: #3e50b5;
+}
+
+.form h3 {
+  font-weight: 400;
+  margin-bottom: 0;
+}
+
+.form button {
+  width: 100%;
+}
+
+.form .btn {
+  margin-bottom: 10px;
+}
+
+.form .form__two-cols {
+  display: flex;
+  justify-content: space-between;
+}
+
+.form .form__two-cols input {
+  flex: 0 1 48%;
+}
+
+.form .form__right-aligned {
+  text-align: right;
+}
+
+.form .form__error-message {
+  text-align: left;
+  color: red;
+}
+
+.form--authenticate input {
+  margin-bottom: 20px;
+}
+
+.form--authenticate .btn {
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #3e50b5;
+  border-color: #3e50b5;
+}
+
+.btn:hover {
+  color: #3e50b5;
+}
+
+.btn-cancel {
+  background-color: #ec004a;
+  border-color: #ec004a;
+}
+
+.btn-cancel:hover {
+  color: #ec004a;
+}
+
+.btn-like {
+  width: 24px;
+  height: 20px;
+  font-size: 0;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  background-image: url(/public/like-empty.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.btn-like--liked,
+.btn-like:hover,
+.btn-like--filled {
+  background-image: url(/public/like-filled.png);
+}
+
+.btn-action {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  color: #647dc8;
+  border: 0;
+  padding: 0;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.btn-action:before {
+  content: "";
+  display: inline-block;
+  background-color: transparent;
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-right: 7px;
+}
+
+.btn-action:hover {
+  color: #647dc8;
+  background: transparent;
+  opacity: 0.5;
+}
+
+.btn-action--remove {
+  color: #ec004a;
+}
+
+.btn-action--remove:hover {
+  color: #ec004a;
+}
+
+.btn-action--remove:before {
+  width: 17px;
+  height: 18px;
+  background-image: url(/public/trash.png);
+}
+
+.btn-action--edit {
+  color: #fff;
+}
+
+.btn-action--edit:before {
+  width: 17px;
+  height: 18px;
+  background-image: url(/public/edit.png);
+  margin-top: 3px;
+}
+
+.btn-action--edit:hover {
+  color: #fff;
+}
+
+.container {
+  max-width: 1540px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.grow-and-fade-in-animation {
+  animation: 0.3s growAndFadeIn;
+  transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1) 0ms,
+    transform 0.2s cubic-bezier(0.4, 0, 0.2, 1) 0ms;
+}
+
+@keyframes growAndFadeIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 400px) {
+  .form .form__two-cols {
+    flex-wrap: wrap;
+  }
+
+  .form .form__two-cols input {
+    flex-basis: 100%;
+  }
+}
